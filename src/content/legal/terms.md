@@ -1,9 +1,9 @@
 ---
 title: Client terms
 description: "The Crewwise client terms: your order, the website plan, Riley the AI front desk, custom websites, fees and payment, cancelling, your data, ownership and liability."
-updated: 2026-11-23
+updated: 2026-12-14
 ---
-Version 1.1 · November 2026
+Version 1.2 · December 2026
 
 ## 1. Who these terms are between, and how you accept them
 
@@ -12,9 +12,9 @@ These terms are between:
 - **Hallmark Data Systems Private Limited**, trading as **Crewwise**, of 3rd Floor, Sunivas Building, St Inez, Panaji, Goa 403001, India ("Crewwise", "we", "us"), and
 - **the business named in your sign-up form** ("you").
 
-**How you accept them.** You accept these terms by ticking the box in our online sign-up form, by signing an order form, or by paying your first invoice. Whoever accepts confirms they're authorised to do so for the business.
+**How you accept them.** You accept these terms by ticking the box in our online sign-up form, by signing an order form, or by paying your first invoice. Whoever accepts confirms they're authorized to do so for the business.
 
-**Version.** This is version 1.1, dated November 2026. When you accept, we'll email you a copy of your sign-up details and a link to this version.
+**Version.** This is version 1.2, dated December 2026. When you accept, we'll email you a copy of your sign-up details and a link to this version.
 
 **Which sections apply to you.** Sections 6 and 7 apply only if you buy Riley. Section 8 applies only if you have the website plan or a custom website. Everything else applies to every service.
 
@@ -23,7 +23,7 @@ These terms are between:
 What you're buying, and its price, are set out in your sign-up form or in a written order confirmation from us (email is fine). Together, these are your "order form".
 
 - **Riley** includes up to 1,000 AI-answered minutes and up to 1,000 text messages a month, unless your order form says otherwise. Extra usage is charged at the rates in your order form.
-- **The website plan** is a monthly subscription, at the price in your order form, that starts on the day you sign up. There is no free trial. It includes your website, its hosting, small text and photo updates, and setting up and keeping your business profiles up to date on Google, Bing, Apple Maps and ChatGPT, where those services allow it. It doesn't include search engine optimisation.
+- **The website plan** is a monthly subscription, at the price in your order form, that starts on the day you sign up. There is no free trial. It includes your website, its hosting, small text and photo updates up to the number in your order form, and setting up your business profiles on Google and Bing. If your business is eligible, we also apply for Apple Maps and ChatGPT; those services decide whether to list you. It doesn't include search engine optimization.
 - **Custom websites:** your order form shows the package, price, delivery estimate and the annual hosting fee that applies from the second year.
 - **Free trials:** if your order includes a free trial, such as a free first month of Riley, it becomes a paid monthly subscription at the price in your order form unless you cancel before the trial ends. We'll remind you by email at least 7 days before it ends. The website plan has no free trial.
 - **Adding services later:** we'll confirm each addition with a new order form, which you accept the same way.
@@ -33,11 +33,11 @@ What you're buying, and its price, are set out in your sign-up form or in a writ
 
 **Riley, the AI front desk.** Riley answers calls forwarded to it from your business number, in your business's name. It collects callers' details, books appointments into your calendar, flags urgent calls to you, and sends follow-up texts and emails that you approve during setup. We set Riley up, adjust it during the first two weeks, and keep it running.
 
-**The website plan.** We build your website from our templates, host it, keep it online and make small updates while your plan is active, as described in section 8. We also set up and keep up to date your business profiles on Google, Bing, Apple Maps and ChatGPT, where those services allow it.
+**The website plan.** We build your website from our templates, host it, keep it online and make small updates while your plan is active, as described in section 8. We also set up your business profiles on Google and Bing, and apply for Apple Maps and ChatGPT if your business is eligible, as described in section 8.
 
 **Custom websites.** We design, build and launch the website package on your order form, as described in section 8.
 
-**What's not included** unless added to the order form in writing: advertising, search engine optimisation, content writing beyond light edits, bulk text or email campaigns, and work on software we didn't build.
+**What's not included** unless added to the order form in writing: advertising, search engine optimization, content writing beyond light edits, bulk text or email campaigns, and work on software we didn't build.
 
 ## 4. Fees, included usage and payment
 
@@ -52,7 +52,7 @@ What you're buying, and its price, are set out in your sign-up form or in a writ
 ## 5. Term, cancellation and leaving
 
 - **No minimum term.** Monthly services run month to month from their start date.
-- **Cancelling:** either of us can cancel a monthly service with 30 days' written notice (email is fine). Annual hosting renews each year unless you tell us before the renewal date.
+- **Cancelling:** you can cancel the website plan at any time (email is fine). It runs to the end of the month you have already paid for. Either of us can cancel any other monthly service with 30 days' written notice, and we can cancel the website plan with 30 days' written notice. Annual hosting renews each year unless you tell us before the renewal date.
 - **We can end it sooner** if you don't pay after a warning, or if the services are used unlawfully or in breach of these terms.
 - **Refunds:** fees already paid aren't refunded, except where the law requires it.
 
@@ -66,7 +66,7 @@ What you're buying, and its price, are set out in your sign-up form or in a writ
 ## 6. Your responsibilities
 
 - **Accurate information.** You give us correct details about your business, services, hours, service area and how you want calls handled, and tell us promptly when anything changes.
-- **Consent for texts.** You'll only ask us to text people who contacted your business or agreed to receive messages from you, and you won't ask us to send marketing texts without the consent the law requires. Every message will let people reply STOP to opt out, and we'll honour opt-outs.
+- **Consent for texts.** You'll only ask us to text people who contacted your business or agreed to receive messages from you, and you won't ask us to send marketing texts without the consent the law requires. Every message will let people reply STOP to opt out, and we'll honor opt-outs.
 - **Call recording.** Calls Riley answers may be recorded and transcribed. Riley tells callers at the start of each call. You're responsible for any other notices your state requires.
 - **Lawful use.** You won't use the services for anything unlawful, misleading or harassing.
 - **Not an emergency service.** Riley isn't a substitute for 911 or any emergency service. Riley flags urgent calls to you, and you're responsible for responding to them.
@@ -86,10 +86,10 @@ What you're buying, and its price, are set out in your sign-up form or in a writ
 - **What you get:** for the website plan, a website built by Crewwise from our templates and the information about your business. For a custom website, the package on your order form, designed and built by our team and our engineering partner, Octalogic.
 - **Your content:** you provide your logo, photos, service details and any text through our onboarding form. Our timelines start once we have them. We may lightly edit wording for clarity.
 - **Timelines** are estimates: about 5 business days for the website plan, 2–3 weeks for Business and 4–5 weeks for Signature, from receiving your content.
-- **Changes:** two rounds of changes are included before launch. On the website plan, small text and photo updates are included after launch too. Further changes, new pages or redesigns are quoted separately.
-- **Business profiles:** for the website plan, we set up and update your profiles on Google, Bing, Apple Maps and ChatGPT where those services allow it. Those services decide what they show and whether they recommend your business. We can't control that.
+- **Changes:** two rounds of changes are included before launch. On the website plan, small text and photo updates are included after launch too, up to the number in your order form. Further changes, new pages or redesigns are quoted separately.
+- **Business profiles:** for the website plan, we set up your profiles on Google and Bing and update them when you tell us something changed. We apply for Apple Maps only if your business has a place customers visit, and for ChatGPT only if OpenAI has a listing for your business. Those services decide whether to verify or list your business, what they show and whether they recommend it. We can't control that.
 - **Your rights:** you confirm you have the right to use any content you give us, such as photos and logos.
-- **Hosting:** while hosting is active, we keep your site online, secure and backed up, and make small text or photo changes on request. Bigger changes are quoted separately.
+- **Hosting:** while hosting is active, we keep your site online, secure and backed up, and make small text or photo changes on request (on the website plan, up to the number in your order form). Bigger changes are quoted separately.
 - **Your domain** is always registered in your name, or transferred to you on request.
 
 ## 9. Your data, privacy and third-party providers
@@ -103,7 +103,7 @@ What you're buying, and its price, are set out in your sign-up form or in a writ
 
 - **What stays ours:** our software setup, Riley's scripts and workflows, our website templates, tools and know-how remain ours. You can use them as part of the services while these terms are active.
 - **What's yours:** your business name, logo, content and data.
-- **Website plan:** the website's design and code stay ours, and you have a licence to use them while your plan is active. If you buy the website out, you own its content and design, and you can keep using any of our template code in it for that one site.
+- **Website plan:** the website's design and code stay ours, and you have a license to use them while your plan is active. If you buy the website out, you own its content and design, and you can keep using any of our template code in it for that one site.
 - **Custom websites:** once a custom website is fully paid, you own its content and design, and you can keep using any of our template code in it for that one site, including after you leave.
 - **Confidentiality:** each of us keeps the other's non-public business information confidential, and uses it only for these terms. This continues after the agreement ends.
 
@@ -124,7 +124,7 @@ What you're buying, and its price, are set out in your sign-up form or in a writ
 - **Notices:** formal notices go by email to the address in your order form. For us: [hello@crewwisehq.com](mailto:hello@crewwisehq.com).
 - **Changes to your order:** changes to your order must be agreed in writing (email is fine).
 - **Events outside our control:** neither of us is responsible for delays caused by events beyond reasonable control, such as network or provider outages, natural disasters or government action.
-- **Transfer:** neither of us can transfer these terms without the other's consent, except as part of selling or reorganising our business.
+- **Transfer:** neither of us can transfer these terms without the other's consent, except as part of selling or reorganizing our business.
 - **Whole agreement:** these terms and your order form are the full agreement between us on these services.
 - **Accepting electronically:** accepting these terms electronically, including by ticking a box in our sign-up form, is as binding as a signature.
 
